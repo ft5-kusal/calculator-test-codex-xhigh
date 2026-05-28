@@ -1,0 +1,9 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: calculator-api
+  datasource:
+    url: jdbc:sqlite:calculator-history.sqlite
+    driver-class-name: org.sqlite.JDBC

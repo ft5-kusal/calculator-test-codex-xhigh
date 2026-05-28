@@ -1,0 +1,18 @@
+{
+  "name": "calculator-test-codex-xhigh",
+  "private": true,
+  "workspaces": [
+    "apps/web"
+  ],
+  "scripts": {
+    "dev": "npm-run-all --parallel dev:web dev:api",
+    "dev:web": "npm --workspace apps/web run dev",
+    "dev:api": "gradle :apps:api:bootRun",
+    "build": "npm --workspace apps/web run build && gradle :apps:api:build",
+    "test": "gradle :apps:api:test",
+    "lint": "npm --workspace apps/web run lint"
+  },
+  "devDependencies": {
+    "npm-run-all": "^4.1.5"
+  }
+}

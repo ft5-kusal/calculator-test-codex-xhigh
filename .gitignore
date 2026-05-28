@@ -1,0 +1,9 @@
+node_modules/
+.next/
+build/
+.gradle/
+out/
+calculator-history.sqlite
+*.log
+.env*.local
+*.tsbuildinfo
